@@ -1,0 +1,7 @@
+Value Proposition for Therapist and Clients 
+
+As any health profession, massage therapists must know the legal rules and regulations of their profession. Therapists are required to work within their scope of practice and are also required to keep track of client records. This includes an intake form/document of consent which serves as the preliminary data of a clients chart. Through the use of our automated intake forms, therapists are able to access their clients information and medical history in a well organized way. This can be beneficial in cases of liability and legal auditing. 
+
+The second function is for SOAP notes or the required documentation to be added to the clients chart. (SOAP is an acronym for subjective, objective, analysis or assessment, and plan) These notes document the medical history of the client,  treatments provided, and any recommendations given by the therapist.
+
+The Plan is really the most important part of this documentation for the client because it notes the personalized suggestions that the therapist has given for the client. Although clients have rights to these SOAP notes, it is not not common for a therapist to send their client this information. StoreWell would like to change that and provide massage therapists an easy way to send their suggestions to their clients so that their clients can be motivated by their progress, and track the many benefits that massage has on their lives. 
